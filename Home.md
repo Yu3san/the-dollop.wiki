@@ -1,1 +1,1 @@
-Welcome to the the-dollop wiki!
+![Hamster ](https://i.ytimg.com/vi/64VexKR9ns4/hqdefault.jpg)
